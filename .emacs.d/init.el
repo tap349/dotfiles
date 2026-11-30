@@ -971,7 +971,6 @@
 
   :bind
   (:map evil-insert-state-map
-        ("C-t" . my/evil-normal-state)
         ("RET" . comment-indent-new-line))
 
   (:map evil-normal-state-map
@@ -1025,9 +1024,6 @@
 
         ("H" . evil-first-non-blank)
         ("L" . evil-last-non-blank))
-
-  (:map evil-replace-state-map
-        ("C-t" . my/evil-normal-state))
 
   ;; https://github.com/noctuid/evil-guide#global-keybindings-and-evil-states
   ;; > motion state is the default the state for help-mode
