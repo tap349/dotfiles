@@ -23,6 +23,7 @@ alias q='open -Fn (#i)*.(jpeg|jpg|png|webp)(Om)'
 # Dev
 #-------------------------------------------------------------------------------
 
+alias cr='claude --resume'
 alias d='docker'
 alias dc='docker compose'
 # https://stackoverflow.com/a/30677813/3632318
