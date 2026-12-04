@@ -932,6 +932,7 @@
   (evil-set-initial-state 'conf-toml-mode 'normal)
   (evil-set-initial-state 'gitignore-mode 'normal)
   (evil-set-initial-state 'go-dot-mod-mode 'normal)
+  (evil-set-initial-state 'go-template-mode 'normal)
   (evil-set-initial-state 'markdown-mode 'normal)
   (evil-set-initial-state 'prog-mode 'normal)
   (evil-set-initial-state 'yaml-mode 'normal)
@@ -1252,6 +1253,9 @@
   :custom-face
   (go-test-pass ((t (:background "#77FF77" :foreground "#000000"))))
   (go-test-fail ((t (:background "#FFBBBB" :foreground "#000000")))))
+
+(use-package go-template-mode
+  :straight t)
 
 ;; - evil-toggle-fold (toggle folding)
 (use-package hideshow
