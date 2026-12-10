@@ -1422,19 +1422,6 @@
    ("C-c n i" . org-roam-node-insert)
    ("C-c n /" . my/org-roam-ripgrep)))
 
-;; - org-roam-ui-mode (launch org-roam-ui in browser)
-(use-package org-roam-ui
-  :straight t
-  :after org-roam
-  ;; Remove duplicate `org-roam-ui' mode names from the mode line
-  ;; (one from org-roam-ui-mode, one from org-roam-ui-follow-mode)
-  :delight org-roam-ui-follow-mode
-  :custom
-  (org-roam-ui-follow t)
-  (org-roam-ui-open-on-start t)
-  (org-roam-ui-sync-theme nil)
-  (org-roam-ui-update-on-save t))
-
 ;; - "C-x p r" - project-query-replace-regexp (replace string in project)
 (use-package project
   ;; Built-in package since Emacs 26
