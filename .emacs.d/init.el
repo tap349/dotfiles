@@ -650,10 +650,17 @@
                                        :inlayHintProvider))
 
   :config
-  ;; Eglot 1.27+ fontifies LSP semantic tokens - don't paint package
-  ;; names and import aliases (gopls `namespace' tokens) as keywords
+  ;; Eglot 1.27+ fontifies LSP semantic tokens:
+  ;;
+  ;; - don't paint package names and import aliases as keywords
+  ;;   (remove `namespace' token type)
+  ;; - don't paint declared names (types, variables) as functions
+  ;;   (remove `declaration'/`definition' token modifiers)
   (setopt eglot-semantic-token-types
-          (remove "namespace" eglot-semantic-token-types))
+          (remove "namespace" eglot-semantic-token-types)
+          eglot-semantic-token-modifiers
+          (seq-difference eglot-semantic-token-modifiers
+                          '("declaration" "definition")))
 
   ;; https://github.com/emacs-lsp/lsp-mode/tree/master/clients
   ;; https://github.com/shuxiao9058/poly-emacs/blob/main/programming.org
