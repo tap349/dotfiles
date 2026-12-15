@@ -103,7 +103,6 @@ brew 'temporal'
 
 cask '1password'
 cask 'cloudflare-warp'
-cask 'figma'
 cask 'miro'
 cask 'openlens'
 cask 'orbstack'
