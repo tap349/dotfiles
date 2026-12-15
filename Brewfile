@@ -4,6 +4,7 @@
 
 tap 'argoproj/tap', trusted: true
 tap 'aws/tap', trusted: true
+tap 'gromgit/homebrew-fuse', trusted: true
 
 #-------------------------------------------------------------------------------
 # Homebrew
