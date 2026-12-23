@@ -1,3 +1,4 @@
 # Personal instructions
 
 - Pick a subagent's model by its task. Routine mechanical work, say bulk renames, repo-wide searches, fixture edits, lint and test runs, goes to Sonnet or Opus via the Agent tool's `model` override. Work that needs analysis or judgement, say reviews and exploration, stays on the session's model.
+- Do not touch the working tree or perform any action without an explicit approval or command. That includes starting the next step of a plan, undoing or stashing earlier work, and committing. Propose the change in the reply and wait for "apply", "commit" or another explicit instruction.
