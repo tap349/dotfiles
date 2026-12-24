@@ -47,7 +47,6 @@ brew 'yq'
 
 cask_args appdir: '/Applications'
 
-cask 'drawio'
 cask 'emacs-app@nightly'
 cask 'flux-app'
 cask 'ghostty@tip'
